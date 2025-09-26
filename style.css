@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+body {
+  font-family: "Press Start 2P", system-ui;
+  background-color: #fbeee6;
+  color: #6b2d1b;
+  margin: 0;
+  min-height: 100vh;
+}
+header {
+  text-align: center;
+  padding: 2rem 0 1rem 0;
+}
+.game-container {
+  background: #fff8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(107, 45, 27, 0.08);
+  margin: 2rem auto;
+  max-width: 400px;
+  padding: 2rem 1rem 1.5rem 1rem;
+  text-align: center;
+}
+.game-status {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  min-height: 2rem;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-template-rows: repeat(3, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.cell {
+  background: #fbeee6;
+  border: 2px solid #6b2d1b;
+  border-radius: 8px;
+  font-size: 2.5rem;
+  color: #6b2d1b;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  outline: none;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cell:disabled {
+  background: #e0cfc2;
+  color: #a67c52;
+  cursor: not-allowed;
+}
+.cell:focus {
+  box-shadow: 0 0 0 2px #a67c52;
+}
+#resetButton {
+  font-family: inherit;
+  background: #6b2d1b;
+  color: #fff8f0;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#resetButton:hover {
+  background: #a67c52;
+}
+.scoreboard {
+  background: #fbeee6;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(107, 45, 27, 0.05);
+}
+.scoreboard h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+.scoreboard p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #a67c52;
+}
+a {
+  color: #a67c52;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 500px) {
+  .board {
+    grid-template-columns: repeat(3, 60px);
+    grid-template-rows: repeat(3, 60px);
+    gap: 6px;
+  }
+  .cell {
+    font-size: 1.7rem;
+    width: 60px;
+    height: 60px;
+  }
+  .game-container {
+    padding: 1rem 0.5rem;
+  }
+}
